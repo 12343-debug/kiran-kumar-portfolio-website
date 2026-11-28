@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+.netlify
+src/3D-portfolio.mp4
+src/ref-frames/
