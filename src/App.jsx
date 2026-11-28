@@ -355,12 +355,12 @@ export default function App() {
                       <h3>{p.name}</h3>
                       <p>{p.blurb}</p>
                       <ul className="panel-list">
-                        {p.points.map((pt) => (
+                        {p.points.slice(0, 3).map((pt) => (
                           <li key={pt}>{pt}</li>
                         ))}
                       </ul>
                       <div className="tags">
-                        {p.tags.map((t) => (
+                        {p.tags.slice(0, 4).map((t) => (
                           <span key={t}>{t}</span>
                         ))}
                       </div>
