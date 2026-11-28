@@ -13,16 +13,17 @@ export const profile = {
   title: 'Computer Science Undergraduate | Software Developer',
   chip: 'Open to internships & entry-level roles',
   lead:
-    'B.Tech Computer Science student graduating in 2027, with hands-on experience in frontend development, MERN stack projects, data structures and algorithms, and software development. I build practical, full-stack applications.',
+    'B.Tech Computer Science student graduating in 2027, with hands-on experience in frontend development, MERN stack projects, data structures and algorithms, and a working understanding of AI, ML, DL and RAG concepts. I build practical full-stack apps and creative 3D web experiences.',
   typed: [
     'practical software.',
     'full-stack MERN apps.',
     'secure REST APIs.',
     'efficient algorithms.',
+    'AI-assisted creative web.',
   ],
   stats: [
     { n: 400, suffix: '+', label: 'coding problems solved' },
-    { n: 2, suffix: '', label: 'full-stack projects' },
+    { n: 3, suffix: '', label: 'shipped projects' },
     { n: null, value: '2027', label: 'graduation' },
   ],
   socials: [
@@ -48,28 +49,29 @@ export const nav = [
 
 export const about = {
   copy:
-    "I'm a B.Tech Computer Science student at RGUKT (IIIT), Andhra Pradesh, graduating in 2027. I have a strong foundation in data structures, algorithms, complexity analysis and object-oriented design, and I apply it by building full-stack web applications.",
+    "I'm a B.Tech Computer Science student at RGUKT (IIIT), Andhra Pradesh, graduating in 2027. I have a strong foundation in data structures, algorithms, complexity analysis and object-oriented design. I build full-stack web applications and also explore AI concepts — including what AI, ML, DL and RAG are and how they fit together — while shipping creative 3D web experiences with modern AI tools.",
   callout:
     'Software engineering internships and entry-level software development roles.',
   facts: [
     ['Education', 'B.Tech, Computer Science and Engineering'],
     ['Graduation', '2027'],
-    ['Primary focus', 'Full-stack (MERN) and DSA'],
+    ['Primary focus', 'Full-stack (MERN), DSA & AI concepts'],
     ['Coding practice', '400+ problems solved'],
-    ['Projects', '2 full-stack applications'],
+    ['Projects', '3 shipped web experiences'],
+    ['AI fluency', 'AI · ML · DL · RAG concepts'],
   ],
   pillars: [
     {
       title: 'Career direction',
-      body: 'Software engineering internships and entry-level software development roles, with a focus on full-stack and backend development.',
+      body: 'Software engineering internships and entry-level software development roles, with a focus on full-stack, backend, and AI-aware product work.',
     },
     {
       title: 'Technical interests',
-      body: 'Full-stack web development, REST API design, authentication and security, data structures and algorithms, and cloud fundamentals.',
+      body: 'Full-stack web development, REST API design, authentication and security, DSA, cloud fundamentals, and conceptual understanding of AI, ML, deep learning and RAG.',
     },
     {
-      title: 'Problem-solving',
-      body: 'I break problems into smaller parts, reason about time and space complexity, and aim for clear, maintainable solutions.',
+      title: 'Creative + AI tooling',
+      body: 'I use ChatGPT, Google Flow, Z.ai and cloud hosting to generate assets, video frames and interactive 3D storytelling experiences for the web.',
     },
   ],
 }
@@ -114,6 +116,18 @@ export const skills = [
     tags: ['ERP Fundamentals', 'SAP Fundamentals'],
     wide: true,
   },
+  {
+    title: 'AI concepts',
+    desc: 'Solid conceptual understanding of what each layer means and how they connect — not production ML research.',
+    tags: ['AI fundamentals', 'Machine Learning', 'Deep Learning', 'RAG concepts'],
+    wide: true,
+  },
+  {
+    title: 'AI creative tools',
+    desc: 'Prompted media and 3D web storytelling workflows.',
+    tags: ['ChatGPT', 'Google Flow', 'Z.ai', 'AI image gen', 'AI video frames'],
+    wide: true,
+  },
 ]
 
 export const experience = {
@@ -131,6 +145,43 @@ export const experience = {
 }
 
 export const projects = [
+  {
+    id: 'noctis',
+    name: 'Noctis AI Visual — 3D Card Experience',
+    slug: 'noctis-ai-visual',
+    blurb:
+      'A 3D card website that tells a car story through AI-generated imagery, Google Flow video frames, and a dismantle sequence that reveals 3D parts.',
+    points: [
+      'AI images generated with ChatGPT',
+      'Videos and frames created with Google Flow',
+      'Car dismantle sequence to showcase 3D parts',
+      'Built with ChatGPT, cloud, Google Flow and Z.ai',
+    ],
+    tags: ['3D Web', 'ChatGPT', 'Google Flow', 'Z.ai', 'Netlify'],
+    links: [{ label: 'Live demo', href: 'https://noctisaivisual.netlify.app/' }],
+    detail: {
+      stackLabel: '3D · AI CREATIVE WEB',
+      overview:
+        'Noctis AI Visual is an interactive 3D card website. AI-generated images (ChatGPT), video sequences from Google Flow, and frame-based storytelling are combined so a car can dismantle on screen and reveal its 3D parts.',
+      problem:
+        'Product and brand stories need more than static images — viewers should feel depth, motion and mechanical detail in the browser.',
+      solution:
+        'An AI-assisted creative pipeline: generate visuals with ChatGPT, produce video/frame sequences with Google Flow, refine with Z.ai, then assemble a 3D card experience hosted on the cloud (Netlify).',
+      features: [
+        'Interactive 3D card presentation',
+        'AI-generated imagery via ChatGPT',
+        'Video and frame sequences from Google Flow',
+        'Car dismantle flow that exposes 3D parts',
+        'Cloud deployment on Netlify',
+        'Tooling mix: ChatGPT, Google Flow, Z.ai and cloud hosting',
+      ],
+      stack: ['3D Web UI', 'ChatGPT', 'Google Flow', 'Z.ai', 'AI image generation', 'AI video frames', 'Netlify'],
+      challenges:
+        'Turning AI-generated stills and video frames into a coherent dismantle narrative that still feels like a polished 3D product experience.',
+      learned:
+        'How to chain generative AI tools into a practical web deliverable, and how RAG/AI/ML/DL concepts map to real creative and product workflows.',
+    },
+  },
   {
     id: 'quickgpt',
     name: 'QuickGPT — AI Chat Application',
@@ -290,4 +341,9 @@ export const marquee = [
   'Git',
   'SQL',
   'Three.js',
+  'RAG',
+  'Machine Learning',
+  'Deep Learning',
+  'ChatGPT',
+  'Google Flow',
 ]

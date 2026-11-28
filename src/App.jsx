@@ -252,13 +252,13 @@ export default function App() {
 
       <header className="orbit-top">
         <a className="orbit-brand" href="#top">
-          <img src="/profile.jpg" alt="Marri Kiran Kumar" />
+          <img src={`${import.meta.env.BASE_URL}profile.jpg`} alt="Marri Kiran Kumar" />
           <span>Marri Kiran Kumar</span>
         </a>
         <div className="orbit-meta">
           <div>
             <b>Software Developer</b>
-            <p>Full-stack MERN · DSA · open to internships</p>
+            <p>Full-stack MERN · DSA · AI concepts · open to internships</p>
           </div>
           <span className="orbit-count">
             {String(focusIndex).padStart(2, '0')} / {String(ORBIT_COUNT).padStart(2, '0')}
@@ -285,8 +285,8 @@ export default function App() {
       </div>
 
       <p className="orbit-blurb">
-        From full-stack MERN apps to DSA practice and real product work at EZWay — I build software that feels clear,
-        practical and thoughtfully engineered.
+        From full-stack MERN apps and DSA practice to AI concepts (AI · ML · DL · RAG) and a 3D Noctis visual experience —
+        plus real product work at EZWay. I build software that feels clear, practical and thoughtfully engineered.
       </p>
 
       <AnimatePresence>
@@ -345,7 +345,9 @@ export default function App() {
           >
             {panel === 'projects' && (
               <Panel title="Projects" onClose={resetOrbitView} showClose={openMode === 'dock'} {...panelPointerProps}>
-                <p className="lead-p">Full-stack MERN applications — auth, APIs, and real product flows.</p>
+                <p className="lead-p">
+                  Full-stack MERN apps plus a 3D AI visual experience — auth, APIs, product flows, and creative web.
+                </p>
                 <div className="project-grid">
                   {projects.map((p) => (
                     <article key={p.id} className="project-card">

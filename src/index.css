@@ -850,6 +850,10 @@ img {
   .project-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .project-card:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
 .project-card {
